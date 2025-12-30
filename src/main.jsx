@@ -12,6 +12,7 @@ import Home from './pages/Home.jsx';
 import Menu from './pages/Menu.jsx';
 import About from './pages/About.jsx';
 import Cart from './pages/Cart.jsx';
+import { CartProvider } from './contexts/CartProvider';
 
 
 const clerkPublishableKey = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY;
@@ -58,9 +59,11 @@ const router = createBrowserRouter([
 // 渲染應用程式，傳入 RouterProvider
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    {/* 3. 使用 ClerkProvider 包裹 RouterProvider */}
     <ClerkProvider publishableKey={clerkPublishableKey}>
-      <RouterProvider router={router} />
+      {/* 2. 用 CartProvider 包裹 RouterProvider */}
+      <CartProvider>
+        <RouterProvider router={router} />
+      </CartProvider>
     </ClerkProvider>
   </React.StrictMode>
 );

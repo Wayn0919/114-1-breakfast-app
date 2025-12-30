@@ -48,5 +48,23 @@
       "price": 20,
       "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80"
     }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "id": "1a4f",
+      "userId": "user_37Klsu9i7gS7lIaVd6wRZGLYnKy",
+      "items": [
+        {
+          "menuItemId": "1",
+          "name": "經典早餐",
+          "price": 25,
+          "quantity": 3
+        }
+      ],
+      "totalAmount": 75,
+      "status": "pending",
+      "createdAt": "2025-12-26T04:14:57.026Z"
+    }
   ]
 }
